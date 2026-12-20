@@ -15,7 +15,7 @@ I have:
 - 🔢 low level / system programming
 
 ## ⚒️ Now working on
-- ✏️ my thesis & now a pet-project - [`gpecs`](https://github.com/tuguzT/gpecs)
+- ✏️ [`gpecs`](https://github.com/tuguzT/gpecs)
 
 Additionally, educational projects of mine could be found at [@tuguzT-education](https://github.com/tuguzT-education) organization.
 
